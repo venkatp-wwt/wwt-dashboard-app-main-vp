@@ -1,0 +1,134 @@
+# ============================================================
+# .gitignore — WWT SC&E Dashboard App
+# ============================================================
+# Sensitive & environment files — NEVER commit these
+# ============================================================
+.env
+*.env
+.env.*
+secrets.json
+credentials.json
+
+# ============================================================
+# Python runtime & build artifacts
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.whl
+*.spec
+
+# ============================================================
+# Virtual environments
+# ============================================================
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# ============================================================
+# SQLite databases — exclude live data, keep schema via db.py
+# ============================================================
+data/*.db
+data/*.db-journal
+data/*.db-shm
+data/*.db-wal
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+
+# ============================================================
+# Application logs — too large and environment-specific
+# ============================================================
+data/*.log
+*.log
+logs/
+
+# ============================================================
+# Temporary / scratch files
+# ============================================================
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+test_write.tmp
+
+# ============================================================
+# macOS system files
+# ============================================================
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# ============================================================
+# IDE & editor configs
+# ============================================================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+.settings/
+
+# ============================================================
+# PDF uploads (large binary, customer-specific)
+# ============================================================
+*.pdf
+
+# ============================================================
+# Node (if frontend tooling is added later)
+# ============================================================
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# ============================================================
+# SSL / TLS certificates & private keys — NEVER commit
+# ============================================================
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+
+# ============================================================
+# Backup files created by editors / scripts
+# ============================================================
+*.backup
+*.ps-backup
+*.orig
+*.bak
+
+# ============================================================
+# Office lock files (temp files created while a doc is open)
+# ============================================================
+.~lock.*#
+
+# ============================================================
+# Customer / engagement-specific data files
+# (Excel trackers, RTMs, etc. — store in SharePoint instead)
+# ============================================================
+*_IR_Requirements_Tracker.xlsx
+*_RTM_*.xlsx
+*_RTM_*.pdf
+
+# ============================================================
+# Claude / Cowork workspace internals
+# ============================================================
+.claude/
+skills-update/
